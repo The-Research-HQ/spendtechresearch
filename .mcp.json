@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spendtechresearch": {
+      "type": "http",
+      "url": "https://spendtechresearch.com/mcp"
+    }
+  }
+}

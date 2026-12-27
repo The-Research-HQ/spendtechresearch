@@ -1,0 +1,13 @@
+{
+  "name": "spendtechresearch",
+  "displayName": "Spend Tech Research",
+  "version": "1.1.0",
+  "description": "Sourced records on finance software from Spend Tech Research: shortlist and compare products, estimate costs and prepare sales calls. Includes templates for dunning letters.",
+  "author": {
+    "name": "The Research HQ",
+    "email": "editors@theresearchhq.com"
+  },
+  "homepage": "https://spendtechresearch.com/tools/mcp-server/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://spendtechresearch.com/privacy/"
+}
